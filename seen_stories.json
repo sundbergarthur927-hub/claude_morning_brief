@@ -1,11 +1,5 @@
 {
     "stories": [
-        {"d":"2026-11-13","s":"nvda-ceo-probe-hearing-nov18-fbi-nov12"},
-        {"d":"2026-11-13","s":"us10y-513-approx-nov12-asian-session"},
-        {"d":"2026-11-13","s":"eurusd-11055-minus032-nov12"},
-        {"d":"2026-11-13","s":"omxs30-335937-flat-nov12"},
-        {"d":"2026-11-13","s":"nordic-movers-saab-boliden-trump-remarks-nov12"},
-        {"d":"2026-11-13","s":"irlab-collapsed-stockholm-nov12"},
         {"d":"2026-11-16","s":"hormuz-tanker-mining-sank-nov15-developing"},
         {"d":"2026-11-16","s":"iran-trump-no-deal-needed-nov13"},
         {"d":"2026-11-16","s":"ukraine-witkoff-kushner-putin-moscow-nov12"},
@@ -141,7 +135,30 @@
         {"d":"2026-11-27","s":"omxs30-325138-plus198-nov26"},
         {"d":"2026-11-27","s":"obx-plus150-nov26"},
         {"d":"2026-11-27","s":"nordic-semiconductor-no-plus62-nov26"},
-        {"d":"2026-11-27","s":"nkt-dk-plus49-74550-nov26"}
+        {"d":"2026-11-27","s":"nkt-dk-plus49-74550-nov26"},
+        {"d":"2026-11-30","s":"hormuz-mines-us-drone-iran-proposal-nov30"},
+        {"d":"2026-11-30","s":"russia-ukraine-overnight-strikes-nov29"},
+        {"d":"2026-11-30","s":"germany-russia-space-nukes-accusation-nov30"},
+        {"d":"2026-11-30","s":"houthis-saudi-jeddah-ports-threat-nov29"},
+        {"d":"2026-11-30","s":"pakistan-troops-saudi-houthi-nov29"},
+        {"d":"2026-11-30","s":"spain-snap-election-vox-nov30"},
+        {"d":"2026-11-30","s":"israel-intl-force-gaza-disarmament-nov29"},
+        {"d":"2026-11-30","s":"united-fidelity-bank-failure-nov29"},
+        {"d":"2026-11-30","s":"beijing-minerals-ban-paused-nov29"},
+        {"d":"2026-11-30","s":"argentina-falklands-itlos-sealion-nov29"},
+        {"d":"2026-11-30","s":"us10y-496-plus1bp-nov27-30"},
+        {"d":"2026-11-30","s":"bund10y-327-plus1bp-nov27"},
+        {"d":"2026-11-30","s":"eurusd-10920-minus015pct-nov30"},
+        {"d":"2026-11-30","s":"omxh25-605973-plus108-nov27"},
+        {"d":"2026-11-30","s":"omxs30-329769-plus142-nov27"},
+        {"d":"2026-11-30","s":"omxc25-197473-plus100-nov27"},
+        {"d":"2026-11-30","s":"obx-plus080-nov27"},
+        {"d":"2026-11-30","s":"tgs-no-plus587-nov27"},
+        {"d":"2026-11-30","s":"norse-atlantic-no-minus40-nov27"},
+        {"d":"2026-11-30","s":"rockwool-dk-abg-downgrade-hold-190-nov27"},
+        {"d":"2026-11-30","s":"dellia-oslo-minus-earnings-nov27"},
+        {"d":"2026-11-30","s":"bundesliga-hamburg-bayern-00-nov28"},
+        {"d":"2026-11-30","s":"bundesliga-paderborn-schalke-81-nov28"}
     ],
-    "last_updated": "2026-11-27"
+    "last_updated": "2026-11-30"
 }
