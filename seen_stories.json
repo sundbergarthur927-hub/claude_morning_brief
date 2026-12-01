@@ -1,21 +1,5 @@
 {
     "stories": [
-        {"d":"2026-11-16","s":"hormuz-tanker-mining-sank-nov15-developing"},
-        {"d":"2026-11-16","s":"iran-trump-no-deal-needed-nov13"},
-        {"d":"2026-11-16","s":"ukraine-witkoff-kushner-putin-moscow-nov12"},
-        {"d":"2026-11-16","s":"saudi-houthi-drones-intercepted-nov15"},
-        {"d":"2026-11-16","s":"canary-islands-1500-migrants-daily-nov15"},
-        {"d":"2026-11-16","s":"asean-summit-modi-philippines-nov16"},
-        {"d":"2026-11-16","s":"pope-leo-andes-amazon-nov16"},
-        {"d":"2026-11-16","s":"us10y-515-approx-fri13nov"},
-        {"d":"2026-11-16","s":"bund-10y-unverified-nov13"},
-        {"d":"2026-11-16","s":"eurusd-11023-fri13nov"},
-        {"d":"2026-11-16","s":"omxh25-633269-minus014-fri13nov"},
-        {"d":"2026-11-16","s":"omxs30-335687-minus007-fri13nov"},
-        {"d":"2026-11-16","s":"omxc25-unverified-nov13"},
-        {"d":"2026-11-16","s":"obx-unverified-nov13"},
-        {"d":"2026-11-16","s":"equinor-obx-top-performer-nov13"},
-        {"d":"2026-11-16","s":"england-32-spain-nations-league-nov14"},
         {"d":"2026-11-17","s":"nvda-huang-resigned-kress-interim-nov15"},
         {"d":"2026-11-17","s":"anthropic-ant-ipo-6x-oversubscribed-pricing-nov18"},
         {"d":"2026-11-17","s":"us10y-513-minus1bp-nov17"},
@@ -158,7 +142,24 @@
         {"d":"2026-11-30","s":"rockwool-dk-abg-downgrade-hold-190-nov27"},
         {"d":"2026-11-30","s":"dellia-oslo-minus-earnings-nov27"},
         {"d":"2026-11-30","s":"bundesliga-hamburg-bayern-00-nov28"},
-        {"d":"2026-11-30","s":"bundesliga-paderborn-schalke-81-nov28"}
+        {"d":"2026-11-30","s":"bundesliga-paderborn-schalke-81-nov28"},
+        {"d":"2026-12-01","s":"euro-area-flash-hicp-nov26-dec1-radar"},
+        {"d":"2026-12-01","s":"hormuz-iran-russia-security-proposal-dec1"},
+        {"d":"2026-12-01","s":"centcom-destroys-iran-mine-drone-dec1"},
+        {"d":"2026-12-01","s":"qatar-lng-force-majeure-hormuz-dec1"},
+        {"d":"2026-12-01","s":"europe-gas-prices-5pct-high-2023-dec1"},
+        {"d":"2026-12-01","s":"india-gdp-79pct-q3-2026"},
+        {"d":"2026-12-01","s":"spacex-denies-iran-starlink-dec1"},
+        {"d":"2026-12-01","s":"us10y-unverified-dec1"},
+        {"d":"2026-12-01","s":"eurusd-10891-plus007-nov30"},
+        {"d":"2026-12-01","s":"omxh25-609140-plus052-nov30"},
+        {"d":"2026-12-01","s":"omxs30-330816-plus032-nov30"},
+        {"d":"2026-12-01","s":"omxc25-unverified-dec1"},
+        {"d":"2026-12-01","s":"obx-unverified-dec1"},
+        {"d":"2026-12-01","s":"nokia-he-730-plus537-nov30"},
+        {"d":"2026-12-01","s":"omxs30-rebalancing-dec1"},
+        {"d":"2026-12-01","s":"targa-kinetik-133bn-nov30"},
+        {"d":"2026-12-01","s":"clariant-ashland-47bn-nov30"}
     ],
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-01"
 }
