@@ -1,14 +1,5 @@
 {
     "stories": [
-        {"d":"2026-11-17","s":"nvda-huang-resigned-kress-interim-nov15"},
-        {"d":"2026-11-17","s":"anthropic-ant-ipo-6x-oversubscribed-pricing-nov18"},
-        {"d":"2026-11-17","s":"us10y-513-minus1bp-nov17"},
-        {"d":"2026-11-17","s":"bund10y-338-plus1bp-nov16"},
-        {"d":"2026-11-17","s":"eurusd-11006-plus008pct-nov17"},
-        {"d":"2026-11-17","s":"omxh25-628967-minus068-nov17"},
-        {"d":"2026-11-17","s":"obx-minus038pct-mon-nov16"},
-        {"d":"2026-11-17","s":"equinor-no-minus294-nov16"},
-        {"d":"2026-11-17","s":"novo-nordisk-dk-plus244-nov16"},
         {"d":"2026-11-18","s":"nvda-ceo-probe-congressional-hearing-today-nov18"},
         {"d":"2026-11-18","s":"anthropic-ipo-pricing-70-78-ant-nasdaq-nov18"},
         {"d":"2026-11-18","s":"us10y-510-approx-minus3bp-nov17"},
@@ -159,7 +150,24 @@
         {"d":"2026-12-01","s":"nokia-he-730-plus537-nov30"},
         {"d":"2026-12-01","s":"omxs30-rebalancing-dec1"},
         {"d":"2026-12-01","s":"targa-kinetik-133bn-nov30"},
-        {"d":"2026-12-01","s":"clariant-ashland-47bn-nov30"}
+        {"d":"2026-12-01","s":"clariant-ashland-47bn-nov30"},
+        {"d":"2026-12-02","s":"euro-area-flash-hicp-37pct-followup-dec1"},
+        {"d":"2026-12-02","s":"hormuz-tugboats-iran-widened-brent95-dec1"},
+        {"d":"2026-12-02","s":"russia-kyiv-bridges-trump-putin-call-dec1"},
+        {"d":"2026-12-02","s":"kushner-ukraine-nato-guarantees-dec1"},
+        {"d":"2026-12-02","s":"pakistan-pm-washington-dec1"},
+        {"d":"2026-12-02","s":"us10y-505-plus13bp-dec1"},
+        {"d":"2026-12-02","s":"bund10y-333-plus7bp-dec1"},
+        {"d":"2026-12-02","s":"eurusd-1086-minus028pct-dec1"},
+        {"d":"2026-12-02","s":"omxh25-616647-plus123-dec1"},
+        {"d":"2026-12-02","s":"omxs30-331221-plus012-dec1"},
+        {"d":"2026-12-02","s":"omxc25-201059-plus213-dec1"},
+        {"d":"2026-12-02","s":"obx-plus115-dec1-pct-only"},
+        {"d":"2026-12-02","s":"vestas-dk-plus833-dec1"},
+        {"d":"2026-12-02","s":"kone-fi-plus352-dec1"},
+        {"d":"2026-12-02","s":"subsea7-no-alltime-high-dec1"},
+        {"d":"2026-12-02","s":"amd-nasdaq-plus8-dec1"},
+        {"d":"2026-12-02","s":"palantir-pltr-plus7-dec1"}
     ],
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-02"
 }
