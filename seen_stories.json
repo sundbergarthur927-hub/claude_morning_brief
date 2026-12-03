@@ -1,11 +1,5 @@
 {
     "stories": [
-        {"d":"2026-11-18","s":"nvda-ceo-probe-congressional-hearing-today-nov18"},
-        {"d":"2026-11-18","s":"anthropic-ipo-pricing-70-78-ant-nasdaq-nov18"},
-        {"d":"2026-11-18","s":"us10y-510-approx-minus3bp-nov17"},
-        {"d":"2026-11-18","s":"bund10y-338-flat-nov17"},
-        {"d":"2026-11-18","s":"omxh25-617405-minus184-nov17-verified"},
-        {"d":"2026-11-18","s":"omxs30-328748-minus163-nov17-verified"},
         {"d":"2026-11-19","s":"ukraine-shenzhen-uschinarussia-summit-nov19"},
         {"d":"2026-11-19","s":"bank-indonesia-25bp-hike-6pct-nov19"},
         {"d":"2026-11-19","s":"canada-sanctions-israeli-settlers-nov19"},
@@ -167,7 +161,26 @@
         {"d":"2026-12-02","s":"kone-fi-plus352-dec1"},
         {"d":"2026-12-02","s":"subsea7-no-alltime-high-dec1"},
         {"d":"2026-12-02","s":"amd-nasdaq-plus8-dec1"},
-        {"d":"2026-12-02","s":"palantir-pltr-plus7-dec1"}
+        {"d":"2026-12-02","s":"palantir-pltr-plus7-dec1"},
+        {"d":"2026-12-03","s":"nvda-congress-evasive-dec2"},
+        {"d":"2026-12-03","s":"hormuz-irgc-3tankers-oil-plus5pct-dec2"},
+        {"d":"2026-12-03","s":"kim-xi-first-statevisit-dec2"},
+        {"d":"2026-12-03","s":"china-orbital-weapon-test-dec2"},
+        {"d":"2026-12-03","s":"us-jolts-ism-strong-10y-above5pct-dec2"},
+        {"d":"2026-12-03","s":"india-parliament-expansion-dec2"},
+        {"d":"2026-12-03","s":"us10y-508-plus3bp-dec2"},
+        {"d":"2026-12-03","s":"bund10y-331-minus2bp-dec2"},
+        {"d":"2026-12-03","s":"eurusd-10858-minus021pct-dec2"},
+        {"d":"2026-12-03","s":"mongodb-mdb-minus194-dec2"},
+        {"d":"2026-12-03","s":"omxh25-618041-plus023-dec2"},
+        {"d":"2026-12-03","s":"omxs30-333580-plus071-dec2"},
+        {"d":"2026-12-03","s":"omxc25-203548-plus124-dec2"},
+        {"d":"2026-12-03","s":"obx-unverified-dec3"},
+        {"d":"2026-12-03","s":"yara-no-plus54-jpmorgan-dec2"},
+        {"d":"2026-12-03","s":"nibe-se-minus33-ms-downgrade-dec2"},
+        {"d":"2026-12-03","s":"powercel-se-plus16-73msek-order-dec2"},
+        {"d":"2026-12-03","s":"olav-thon-eiendom-vats-intragroup-dec2"},
+        {"d":"2026-12-03","s":"nordiccapital-altevum-bwxt-800m-dec1"}
     ],
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-03"
 }
