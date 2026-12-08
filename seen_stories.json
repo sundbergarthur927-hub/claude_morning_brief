@@ -1,20 +1,5 @@
 {
     "stories": [
-        {"d":"2026-11-23","s":"nvda-sec-accounting-probe-minus14-fri20nov"},
-        {"d":"2026-11-23","s":"iran-trump-dirtybomb-military-threat-sat21nov"},
-        {"d":"2026-11-23","s":"ai-selloff-sp500-correction-nasdaq-erases2026gains"},
-        {"d":"2026-11-23","s":"denmark-expels-russia-defence-attache-sat21nov"},
-        {"d":"2026-11-23","s":"germany-merz-qatar-defence-energy-pact-sat21nov"},
-        {"d":"2026-11-23","s":"iea-oil-market-surplus-firstsince-iran-war"},
-        {"d":"2026-11-23","s":"china-iraqi-crude-us-blockade-iran-oil"},
-        {"d":"2026-11-23","s":"lufthansa-1000-jobs-cut-ninemonth-loss"},
-        {"d":"2026-11-23","s":"us10y-4912-minus14bp-fri20nov"},
-        {"d":"2026-11-23","s":"eurusd-10982-unverified-mon23nov"},
-        {"d":"2026-11-23","s":"amd-nasdaq-minus133-fri20nov-nvda-probe"},
-        {"d":"2026-11-23","s":"omxh25-590512-minus304-fri20nov"},
-        {"d":"2026-11-23","s":"omxs30-317506-minus251-fri20nov"},
-        {"d":"2026-11-23","s":"bundesliga-dortmund-top-leipzig51-sat21nov"},
-        {"d":"2026-11-23","s":"bundesliga-sun22nov-augsburg-bremen"},
         {"d":"2026-11-24","s":"nvda-huang-reinstated-ceo-nov23-plus31"},
         {"d":"2026-11-24","s":"iran-hormuz-allmeansthreaten-nov23-trump"},
         {"d":"2026-11-24","s":"iran-judiciary-290bn-damages-claim-nov23"},
@@ -184,7 +169,14 @@
         {"d":"2026-12-07","s":"omxh25-unverified-dec7"},
         {"d":"2026-12-07","s":"omxc25-unverified-dec7"},
         {"d":"2026-12-07","s":"nordic-movers-saab-evo-atco-hm-gjensidige-dec4"},
-        {"d":"2026-12-07","s":"intesa-mps-393bn-dec2026"}
+        {"d":"2026-12-07","s":"intesa-mps-393bn-dec2026"},
+        {"d":"2026-12-08","s":"russia-ukraine-rocketbrigade-retaliation-dec7"},
+        {"d":"2026-12-08","s":"germany-shadow-fleet-tanker-seized-dec7"},
+        {"d":"2026-12-08","s":"kerch-bridge-explosion-dec7"},
+        {"d":"2026-12-08","s":"us10y-unverified-dec8"},
+        {"d":"2026-12-08","s":"bund10y-unverified-dec8"},
+        {"d":"2026-12-08","s":"eurusd-10865-plus059-dec7-ecb"},
+        {"d":"2026-12-08","s":"nordic-indices-unverified-dec8"}
     ],
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
 }
