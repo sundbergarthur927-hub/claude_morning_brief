@@ -1,12 +1,5 @@
 {
     "stories": [
-        {"d":"2026-11-26","s":"hormuz-virtually-paralyzed-5tankers-nov25"},
-        {"d":"2026-11-26","s":"russia-strikes-ukraine-energy-nov25"},
-        {"d":"2026-11-26","s":"sanofi-insmed-41bn-nov24"},
-        {"d":"2026-11-26","s":"us10y-4848-minus56bp-nov25"},
-        {"d":"2026-11-26","s":"bund10y-322-minus4bp-nov25-search"},
-        {"d":"2026-11-26","s":"eurusd-10935-ecb-ref-nov25"},
-        {"d":"2026-11-26","s":"nordic-indices-unverified-nov25"},
         {"d":"2026-11-27","s":"hormuz-vessel-coordination-mandate-kuwait-drones-nov26"},
         {"d":"2026-11-27","s":"russia-113drone-missile-attack-ukraine-nov26"},
         {"d":"2026-11-27","s":"us-621m-f16-sustainment-ukraine-nov26"},
@@ -177,7 +170,27 @@
         {"d":"2026-12-10","s":"roche-progentos-145bn-dec9"},
         {"d":"2026-12-10","s":"ucl-realmadrid-arsenal-42-dec9"},
         {"d":"2026-12-10","s":"ucl-liverpool-porto-12-dec9"},
-        {"d":"2026-12-10","s":"ucl-dortmund-inter-21-dec9"}
+        {"d":"2026-12-10","s":"ucl-dortmund-inter-21-dec9"},
+        {"d":"2026-12-11","s":"us-cpi-nov-37pct-dec10-followup"},
+        {"d":"2026-12-11","s":"nvda-10q-compliance-risk-minus53-dec10"},
+        {"d":"2026-12-11","s":"hormuz-tankers-idling-56dark-brent90-dec10"},
+        {"d":"2026-12-11","s":"trump-pickaxe-mountain-iran-strike-dec10"},
+        {"d":"2026-12-11","s":"broadcom-q4-beat-ai-fy27-dec9"},
+        {"d":"2026-12-11","s":"sp500-minus291-hawkish-fed-cpi-dec10"},
+        {"d":"2026-12-11","s":"us10y-491-minus5bp-dec10"},
+        {"d":"2026-12-11","s":"bund10y-314-minus3bp-dec10"},
+        {"d":"2026-12-11","s":"eurusd-unverified-dec10"},
+        {"d":"2026-12-11","s":"omxh25-612626-minus095-dec10"},
+        {"d":"2026-12-11","s":"omxs30-331640-minus136-dec10"},
+        {"d":"2026-12-11","s":"omxc25-20034-plus002-dec10"},
+        {"d":"2026-12-11","s":"obx-minus089-dec10"},
+        {"d":"2026-12-11","s":"vestas-dk-plus612-dec10"},
+        {"d":"2026-12-11","s":"okta-okta-minus947-dec10"},
+        {"d":"2026-12-11","s":"ciena-cien-minus79-dec10"},
+        {"d":"2026-12-11","s":"rollins-rol-minus643-dec10"},
+        {"d":"2026-12-11","s":"caterpillar-cat-minus60-dec10"},
+        {"d":"2026-12-11","s":"adobe-adbe-minus58-dec10"},
+        {"d":"2026-12-11","s":"nexans-viakable-44bn-dec9"}
     ],
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-11"
 }
