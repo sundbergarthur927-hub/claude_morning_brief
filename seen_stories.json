@@ -1,20 +1,5 @@
 {
     "stories": [
-        {"d":"2026-11-27","s":"hormuz-vessel-coordination-mandate-kuwait-drones-nov26"},
-        {"d":"2026-11-27","s":"russia-113drone-missile-attack-ukraine-nov26"},
-        {"d":"2026-11-27","s":"us-621m-f16-sustainment-ukraine-nov26"},
-        {"d":"2026-11-27","s":"saudi-intercepts-houthi-ballistic-riyadh-nov26"},
-        {"d":"2026-11-27","s":"trump-rutte-mar-a-lago-iran-ukraine-nov26"},
-        {"d":"2026-11-27","s":"iran-7conditions-qatar-pakistan-mediators-nov26"},
-        {"d":"2026-11-27","s":"eu-leaders-putin-summit-engagement-nov26"},
-        {"d":"2026-11-27","s":"us10y-492-plus4bp-nov27"},
-        {"d":"2026-11-27","s":"bund10y-326-plus4bp-nov26-close"},
-        {"d":"2026-11-27","s":"eurusd-10975-plus005pct-nov27"},
-        {"d":"2026-11-27","s":"omxh25-599473-plus218-nov26"},
-        {"d":"2026-11-27","s":"omxs30-325138-plus198-nov26"},
-        {"d":"2026-11-27","s":"obx-plus150-nov26"},
-        {"d":"2026-11-27","s":"nordic-semiconductor-no-plus62-nov26"},
-        {"d":"2026-11-27","s":"nkt-dk-plus49-74550-nov26"},
         {"d":"2026-11-30","s":"hormuz-mines-us-drone-iran-proposal-nov30"},
         {"d":"2026-11-30","s":"russia-ukraine-overnight-strikes-nov29"},
         {"d":"2026-11-30","s":"germany-russia-space-nukes-accusation-nov30"},
@@ -190,7 +175,21 @@
         {"d":"2026-12-11","s":"rollins-rol-minus643-dec10"},
         {"d":"2026-12-11","s":"caterpillar-cat-minus60-dec10"},
         {"d":"2026-12-11","s":"adobe-adbe-minus58-dec10"},
-        {"d":"2026-12-11","s":"nexans-viakable-44bn-dec9"}
+        {"d":"2026-12-11","s":"nexans-viakable-44bn-dec9"},
+        {"d":"2026-12-14","s":"hormuz-irgc-5tankers-mines-uscentcom-denies-dec13"},
+        {"d":"2026-12-14","s":"russia-ukraine-powergrid-zelenskyy-noreadmission-dec13"},
+        {"d":"2026-12-14","s":"israel-eisenkot-pm-lapid-nopaltstate-dec13"},
+        {"d":"2026-12-14","s":"serbia-factory-explosion-13dead-dec12"},
+        {"d":"2026-12-14","s":"canada-india-cepa-concluded-dec12"},
+        {"d":"2026-12-14","s":"vietnam-us-tariffs-zero-g20-dec13"},
+        {"d":"2026-12-14","s":"northkorea-japan-longrange-targets-dec13"},
+        {"d":"2026-12-14","s":"us10y-488-minus3bp-dec11"},
+        {"d":"2026-12-14","s":"bund10y-unverified-dec11"},
+        {"d":"2026-12-14","s":"eurusd-10786-approx-dec11"},
+        {"d":"2026-12-14","s":"nordic-indices-unverified-dec11"},
+        {"d":"2026-12-14","s":"omxs30-broad-decline-open-dec11"},
+        {"d":"2026-12-14","s":"goldfields-northernstar-38bn-revised-dec2026"},
+        {"d":"2026-12-14","s":"clearlake-troon-2bn-dec10"}
     ],
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-14"
 }
