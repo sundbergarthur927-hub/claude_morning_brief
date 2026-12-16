@@ -1,22 +1,5 @@
 {
     "stories": [
-        {"d":"2026-12-01","s":"euro-area-flash-hicp-nov26-dec1-radar"},
-        {"d":"2026-12-01","s":"hormuz-iran-russia-security-proposal-dec1"},
-        {"d":"2026-12-01","s":"centcom-destroys-iran-mine-drone-dec1"},
-        {"d":"2026-12-01","s":"qatar-lng-force-majeure-hormuz-dec1"},
-        {"d":"2026-12-01","s":"europe-gas-prices-5pct-high-2023-dec1"},
-        {"d":"2026-12-01","s":"india-gdp-79pct-q3-2026"},
-        {"d":"2026-12-01","s":"spacex-denies-iran-starlink-dec1"},
-        {"d":"2026-12-01","s":"us10y-unverified-dec1"},
-        {"d":"2026-12-01","s":"eurusd-10891-plus007-nov30"},
-        {"d":"2026-12-01","s":"omxh25-609140-plus052-nov30"},
-        {"d":"2026-12-01","s":"omxs30-330816-plus032-nov30"},
-        {"d":"2026-12-01","s":"omxc25-unverified-dec1"},
-        {"d":"2026-12-01","s":"obx-unverified-dec1"},
-        {"d":"2026-12-01","s":"nokia-he-730-plus537-nov30"},
-        {"d":"2026-12-01","s":"omxs30-rebalancing-dec1"},
-        {"d":"2026-12-01","s":"targa-kinetik-133bn-nov30"},
-        {"d":"2026-12-01","s":"clariant-ashland-47bn-nov30"},
         {"d":"2026-12-02","s":"euro-area-flash-hicp-37pct-followup-dec1"},
         {"d":"2026-12-02","s":"hormuz-tugboats-iran-widened-brent95-dec1"},
         {"d":"2026-12-02","s":"russia-kyiv-bridges-trump-putin-call-dec1"},
@@ -184,7 +167,23 @@
         {"d":"2026-12-15","s":"stellantis-stla-minus81-dec14"},
         {"d":"2026-12-15","s":"expedia-expe-minus60-jefferies-dec14"},
         {"d":"2026-12-15","s":"ddog-plus64-cybersecurity-dec14"},
-        {"d":"2026-12-15","s":"expro-bakerhughes-subsea-35bn-dec13"}
+        {"d":"2026-12-15","s":"expro-bakerhughes-subsea-35bn-dec13"},
+        {"d":"2026-12-16","s":"riksbank-dec16-hold-expected"},
+        {"d":"2026-12-16","s":"fed-dec9-week-after-10y-down-eurusd-lower"},
+        {"d":"2026-12-16","s":"russia-ukraine-pow-swap-ceasefire-dec15"},
+        {"d":"2026-12-16","s":"us-india-interim-trade-deal-dec15"},
+        {"d":"2026-12-16","s":"northkorea-decisive-nuclear-steps-dec15"},
+        {"d":"2026-12-16","s":"uk-investigation-trump-putin-ukraine-memo-dec15"},
+        {"d":"2026-12-16","s":"us10y-unverified-dec16"},
+        {"d":"2026-12-16","s":"bund10y-unverified-dec16"},
+        {"d":"2026-12-16","s":"eurusd-10733-minus020pct-dec15"},
+        {"d":"2026-12-16","s":"omxh25-603043-minus119-dec15"},
+        {"d":"2026-12-16","s":"omxs30-324702-minus135-dec15"},
+        {"d":"2026-12-16","s":"omxc25-196609-plus016-dec15"},
+        {"d":"2026-12-16","s":"obx-197840-minus124-dec15"},
+        {"d":"2026-12-16","s":"atlas-copco-a-se-minus31-dec15"},
+        {"d":"2026-12-16","s":"saab-b-se-plus27-dec15"},
+        {"d":"2026-12-16","s":"volvo-cars-b-se-positive-dec15"}
     ],
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-16"
 }
