@@ -1,22 +1,5 @@
 {
     "stories": [
-        {"d":"2026-12-02","s":"euro-area-flash-hicp-37pct-followup-dec1"},
-        {"d":"2026-12-02","s":"hormuz-tugboats-iran-widened-brent95-dec1"},
-        {"d":"2026-12-02","s":"russia-kyiv-bridges-trump-putin-call-dec1"},
-        {"d":"2026-12-02","s":"kushner-ukraine-nato-guarantees-dec1"},
-        {"d":"2026-12-02","s":"pakistan-pm-washington-dec1"},
-        {"d":"2026-12-02","s":"us10y-505-plus13bp-dec1"},
-        {"d":"2026-12-02","s":"bund10y-333-plus7bp-dec1"},
-        {"d":"2026-12-02","s":"eurusd-1086-minus028pct-dec1"},
-        {"d":"2026-12-02","s":"omxh25-616647-plus123-dec1"},
-        {"d":"2026-12-02","s":"omxs30-331221-plus012-dec1"},
-        {"d":"2026-12-02","s":"omxc25-201059-plus213-dec1"},
-        {"d":"2026-12-02","s":"obx-plus115-dec1-pct-only"},
-        {"d":"2026-12-02","s":"vestas-dk-plus833-dec1"},
-        {"d":"2026-12-02","s":"kone-fi-plus352-dec1"},
-        {"d":"2026-12-02","s":"subsea7-no-alltime-high-dec1"},
-        {"d":"2026-12-02","s":"amd-nasdaq-plus8-dec1"},
-        {"d":"2026-12-02","s":"palantir-pltr-plus7-dec1"},
         {"d":"2026-12-03","s":"nvda-congress-evasive-dec2"},
         {"d":"2026-12-03","s":"hormuz-irgc-3tankers-oil-plus5pct-dec2"},
         {"d":"2026-12-03","s":"kim-xi-first-statevisit-dec2"},
@@ -183,7 +166,12 @@
         {"d":"2026-12-16","s":"obx-197840-minus124-dec15"},
         {"d":"2026-12-16","s":"atlas-copco-a-se-minus31-dec15"},
         {"d":"2026-12-16","s":"saab-b-se-plus27-dec15"},
-        {"d":"2026-12-16","s":"volvo-cars-b-se-positive-dec15"}
+        {"d":"2026-12-16","s":"volvo-cars-b-se-positive-dec15"},
+        {"d":"2026-12-17","s":"ecb-decision-dec17-radar"},
+        {"d":"2026-12-17","s":"boe-decision-dec17-radar"},
+        {"d":"2026-12-17","s":"riksbank-hiked-200-dec16-followup"},
+        {"d":"2026-12-17","s":"omxs30-321096-minus111-dec16"},
+        {"d":"2026-12-17","s":"eurusd-approx10666-dec16"}
     ],
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-17"
 }
