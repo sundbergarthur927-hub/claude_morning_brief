@@ -1,24 +1,5 @@
 {
     "stories": [
-        {"d":"2026-12-03","s":"nvda-congress-evasive-dec2"},
-        {"d":"2026-12-03","s":"hormuz-irgc-3tankers-oil-plus5pct-dec2"},
-        {"d":"2026-12-03","s":"kim-xi-first-statevisit-dec2"},
-        {"d":"2026-12-03","s":"china-orbital-weapon-test-dec2"},
-        {"d":"2026-12-03","s":"us-jolts-ism-strong-10y-above5pct-dec2"},
-        {"d":"2026-12-03","s":"india-parliament-expansion-dec2"},
-        {"d":"2026-12-03","s":"us10y-508-plus3bp-dec2"},
-        {"d":"2026-12-03","s":"bund10y-331-minus2bp-dec2"},
-        {"d":"2026-12-03","s":"eurusd-10858-minus021pct-dec2"},
-        {"d":"2026-12-03","s":"mongodb-mdb-minus194-dec2"},
-        {"d":"2026-12-03","s":"omxh25-618041-plus023-dec2"},
-        {"d":"2026-12-03","s":"omxs30-333580-plus071-dec2"},
-        {"d":"2026-12-03","s":"omxc25-203548-plus124-dec2"},
-        {"d":"2026-12-03","s":"obx-unverified-dec3"},
-        {"d":"2026-12-03","s":"yara-no-plus54-jpmorgan-dec2"},
-        {"d":"2026-12-03","s":"nibe-se-minus33-ms-downgrade-dec2"},
-        {"d":"2026-12-03","s":"powercel-se-plus16-73msek-order-dec2"},
-        {"d":"2026-12-03","s":"olav-thon-eiendom-vats-intragroup-dec2"},
-        {"d":"2026-12-03","s":"nordiccapital-altevum-bwxt-800m-dec1"},
         {"d":"2026-12-04","s":"us-jobs-nov-2026-consensus-86k-dec4"},
         {"d":"2026-12-04","s":"hormuz-highest-intensity-summer-dec3"},
         {"d":"2026-12-04","s":"us-jobless-claims-1969-low-dec3"},
@@ -171,7 +152,10 @@
         {"d":"2026-12-17","s":"boe-decision-dec17-radar"},
         {"d":"2026-12-17","s":"riksbank-hiked-200-dec16-followup"},
         {"d":"2026-12-17","s":"omxs30-321096-minus111-dec16"},
-        {"d":"2026-12-17","s":"eurusd-approx10666-dec16"}
+        {"d":"2026-12-17","s":"eurusd-approx10666-dec16"},
+        {"d":"2026-12-18","s":"ecb-decision-dec17-followup-unverified"},
+        {"d":"2026-12-18","s":"boe-decision-dec17-followup-unverified"},
+        {"d":"2026-12-18","s":"rates-fx-nordic-unverified-dec17"}
     ],
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-18"
 }
