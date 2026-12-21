@@ -1,161 +1,589 @@
 {
     "stories": [
-        {"d":"2026-12-04","s":"us-jobs-nov-2026-consensus-86k-dec4"},
-        {"d":"2026-12-04","s":"hormuz-highest-intensity-summer-dec3"},
-        {"d":"2026-12-04","s":"us-jobless-claims-1969-low-dec3"},
-        {"d":"2026-12-04","s":"bitcoin-crash-quantum-ai-fears-dec3"},
-        {"d":"2026-12-04","s":"gold-3700-safe-haven-dec3"},
-        {"d":"2026-12-04","s":"wti-below85-dec3"},
-        {"d":"2026-12-04","s":"korea-kospi-bull-market-third-2026-dec3"},
-        {"d":"2026-12-04","s":"us10y-unverified-dec4"},
-        {"d":"2026-12-04","s":"eurusd-1082-approx-dec3"},
-        {"d":"2026-12-04","s":"omxh25-623329-plus086-dec3"},
-        {"d":"2026-12-04","s":"omxs30-336248-plus081-dec3"},
-        {"d":"2026-12-04","s":"omxc25-unverified-dec4"},
-        {"d":"2026-12-04","s":"obx-minus062-dec3"},
-        {"d":"2026-12-04","s":"nel-asa-no-plus745-dec3"},
-        {"d":"2026-12-04","s":"volvo-se-truck-orders-dec3"},
-        {"d":"2026-12-04","s":"f5-ffiv-plus1845-cybersecurity-dec3"},
-        {"d":"2026-12-04","s":"palo-alto-panw-plus1681-cybersecurity-dec3"},
-        {"d":"2026-12-04","s":"crowdstrike-crwd-plus1589-cybersecurity-dec3"},
-        {"d":"2026-12-04","s":"strategy-mstr-minus1549-bitcoin-dec3"},
-        {"d":"2026-12-04","s":"coinbase-coin-minus992-bitcoin-dec3"},
-        {"d":"2026-12-04","s":"cintas-unifirst-ftc-55bn-dec2"},
-        {"d":"2026-12-07","s":"us-jobs-nov-miss-minus6k-followup-dec4"},
-        {"d":"2026-12-07","s":"hormuz-5tankers-fires-dec5-oil-unfazed"},
-        {"d":"2026-12-07","s":"russia-ukraine-strikes-nuke-lab-nnovgorod-dec6"},
-        {"d":"2026-12-07","s":"nvda-senate-continued-dec4-mixed"},
-        {"d":"2026-12-07","s":"hegseth-blocks-patriot-ukraine-dec6"},
-        {"d":"2026-12-07","s":"lithuania-cancels-kaliningrad-dec6"},
-        {"d":"2026-12-07","s":"pakistan-rekodiq-barrick-suspends-dec6"},
-        {"d":"2026-12-07","s":"iraq-opec-suspension-floated-denied"},
-        {"d":"2026-12-07","s":"china-ai-hack-usgov-dec6"},
-        {"d":"2026-12-07","s":"us10y-502-approx-minus6bp-dec4"},
-        {"d":"2026-12-07","s":"bund10y-unverified-dec7"},
-        {"d":"2026-12-07","s":"eurusd-10801-ecb-ref-dec4"},
-        {"d":"2026-12-07","s":"omxs30-335921-minus010-dec4"},
-        {"d":"2026-12-07","s":"obx-plus010-dec4"},
-        {"d":"2026-12-07","s":"omxh25-unverified-dec7"},
-        {"d":"2026-12-07","s":"omxc25-unverified-dec7"},
-        {"d":"2026-12-07","s":"nordic-movers-saab-evo-atco-hm-gjensidige-dec4"},
-        {"d":"2026-12-07","s":"intesa-mps-393bn-dec2026"},
-        {"d":"2026-12-08","s":"russia-ukraine-rocketbrigade-retaliation-dec7"},
-        {"d":"2026-12-08","s":"germany-shadow-fleet-tanker-seized-dec7"},
-        {"d":"2026-12-08","s":"kerch-bridge-explosion-dec7"},
-        {"d":"2026-12-08","s":"us10y-unverified-dec8"},
-        {"d":"2026-12-08","s":"bund10y-unverified-dec8"},
-        {"d":"2026-12-08","s":"eurusd-10865-plus059-dec7-ecb"},
-        {"d":"2026-12-08","s":"nordic-indices-unverified-dec8"},
-        {"d":"2026-12-09","s":"fed-decision-dec9-hike-expected-21h"},
-        {"d":"2026-12-09","s":"hormuz-econ-dday-threat-rial-freefall-dec8"},
-        {"d":"2026-12-09","s":"russia-ukraine-massive-retaliation-dec8"},
-        {"d":"2026-12-09","s":"eu-leaders-kyiv-visit-dec8"},
-        {"d":"2026-12-09","s":"us-canada-tariff-threat-dec8"},
-        {"d":"2026-12-09","s":"houthis-60killed-saudi-crossborder-dec8"},
-        {"d":"2026-12-09","s":"us10y-502approx-tier-b-dec8"},
-        {"d":"2026-12-09","s":"bund10y-321approx-tier-b-dec8"},
-        {"d":"2026-12-09","s":"eurusd-10863-approx-dec9"},
-        {"d":"2026-12-09","s":"omxh25-617121-minus058-dec8"},
-        {"d":"2026-12-09","s":"omxs30-plus10-tier-b-dec8"},
-        {"d":"2026-12-09","s":"omxc25-unverified-dec9"},
-        {"d":"2026-12-09","s":"obx-unverified-dec9"},
-        {"d":"2026-12-09","s":"ucl-md6-bayern-35-slavia-dec8"},
-        {"d":"2026-12-09","s":"ucl-md6-barcelona-21-mancity-dec8"},
-        {"d":"2026-12-09","s":"ucl-md6-other-results-dec8"},
-        {"d":"2026-12-10","s":"us-cpi-nov-radar-dec10"},
-        {"d":"2026-12-10","s":"fed-dec9-hike-4pct-425-dotplot-4-6-dec10"},
-        {"d":"2026-12-10","s":"hormuz-irgc-forever-tankers-mines-dec9"},
-        {"d":"2026-12-10","s":"rates-unverified-dec9-dec10"},
-        {"d":"2026-12-10","s":"eurusd-10884-minus007-dec10"},
-        {"d":"2026-12-10","s":"micron-mu-plus862-35bn-buyback-dec9"},
-        {"d":"2026-12-10","s":"coinbase-coin-plus735-bitcoin-dec9"},
-        {"d":"2026-12-10","s":"omxh25-618526-dec9"},
-        {"d":"2026-12-10","s":"omxs30-336228-plus027-dec9"},
-        {"d":"2026-12-10","s":"omxc25-200293-plus075-dec9"},
-        {"d":"2026-12-10","s":"obx-alltime-high-plus057-dec9"},
-        {"d":"2026-12-10","s":"frontline-fro-no-plus318-dec9"},
-        {"d":"2026-12-10","s":"saab-b-se-plus185-dec9"},
-        {"d":"2026-12-10","s":"advent-bain-melrose-87bn-dec9"},
-        {"d":"2026-12-10","s":"roche-progentos-145bn-dec9"},
-        {"d":"2026-12-10","s":"ucl-realmadrid-arsenal-42-dec9"},
-        {"d":"2026-12-10","s":"ucl-liverpool-porto-12-dec9"},
-        {"d":"2026-12-10","s":"ucl-dortmund-inter-21-dec9"},
-        {"d":"2026-12-11","s":"us-cpi-nov-37pct-dec10-followup"},
-        {"d":"2026-12-11","s":"nvda-10q-compliance-risk-minus53-dec10"},
-        {"d":"2026-12-11","s":"hormuz-tankers-idling-56dark-brent90-dec10"},
-        {"d":"2026-12-11","s":"trump-pickaxe-mountain-iran-strike-dec10"},
-        {"d":"2026-12-11","s":"broadcom-q4-beat-ai-fy27-dec9"},
-        {"d":"2026-12-11","s":"sp500-minus291-hawkish-fed-cpi-dec10"},
-        {"d":"2026-12-11","s":"us10y-491-minus5bp-dec10"},
-        {"d":"2026-12-11","s":"bund10y-314-minus3bp-dec10"},
-        {"d":"2026-12-11","s":"eurusd-unverified-dec10"},
-        {"d":"2026-12-11","s":"omxh25-612626-minus095-dec10"},
-        {"d":"2026-12-11","s":"omxs30-331640-minus136-dec10"},
-        {"d":"2026-12-11","s":"omxc25-20034-plus002-dec10"},
-        {"d":"2026-12-11","s":"obx-minus089-dec10"},
-        {"d":"2026-12-11","s":"vestas-dk-plus612-dec10"},
-        {"d":"2026-12-11","s":"okta-okta-minus947-dec10"},
-        {"d":"2026-12-11","s":"ciena-cien-minus79-dec10"},
-        {"d":"2026-12-11","s":"rollins-rol-minus643-dec10"},
-        {"d":"2026-12-11","s":"caterpillar-cat-minus60-dec10"},
-        {"d":"2026-12-11","s":"adobe-adbe-minus58-dec10"},
-        {"d":"2026-12-11","s":"nexans-viakable-44bn-dec9"},
-        {"d":"2026-12-14","s":"hormuz-irgc-5tankers-mines-uscentcom-denies-dec13"},
-        {"d":"2026-12-14","s":"russia-ukraine-powergrid-zelenskyy-noreadmission-dec13"},
-        {"d":"2026-12-14","s":"israel-eisenkot-pm-lapid-nopaltstate-dec13"},
-        {"d":"2026-12-14","s":"serbia-factory-explosion-13dead-dec12"},
-        {"d":"2026-12-14","s":"canada-india-cepa-concluded-dec12"},
-        {"d":"2026-12-14","s":"vietnam-us-tariffs-zero-g20-dec13"},
-        {"d":"2026-12-14","s":"northkorea-japan-longrange-targets-dec13"},
-        {"d":"2026-12-14","s":"us10y-488-minus3bp-dec11"},
-        {"d":"2026-12-14","s":"bund10y-unverified-dec11"},
-        {"d":"2026-12-14","s":"eurusd-10786-approx-dec11"},
-        {"d":"2026-12-14","s":"nordic-indices-unverified-dec11"},
-        {"d":"2026-12-14","s":"omxs30-broad-decline-open-dec11"},
-        {"d":"2026-12-14","s":"goldfields-northernstar-38bn-revised-dec2026"},
-        {"d":"2026-12-14","s":"clearlake-troon-2bn-dec10"},
-        {"d":"2026-12-15","s":"sp500-minus115-oracle-q2-miss-dec14"},
-        {"d":"2026-12-15","s":"oracle-q2-fy27-miss-dec14"},
-        {"d":"2026-12-15","s":"trump-media-tae-nuclear-6bn-vote-dec14"},
-        {"d":"2026-12-15","s":"us10y-486-plus06bp-dec14"},
-        {"d":"2026-12-15","s":"bund10y-310-minus2bp-dec14"},
-        {"d":"2026-12-15","s":"eurusd-10735-minus007pct-dec14"},
-        {"d":"2026-12-15","s":"omxh25-610298-plus071-dec14"},
-        {"d":"2026-12-15","s":"omxs30-329161-plus011-dec14"},
-        {"d":"2026-12-15","s":"omxc25-196295-minus111-dec14"},
-        {"d":"2026-12-15","s":"obx-200320-plus101-dec14"},
-        {"d":"2026-12-15","s":"nordsemi-no-plus435-dec14"},
-        {"d":"2026-12-15","s":"nokia-he-plus227-dec14"},
-        {"d":"2026-12-15","s":"take-two-ttwo-minus94-dec14"},
-        {"d":"2026-12-15","s":"bmy-minus84-milvexian-dec14"},
-        {"d":"2026-12-15","s":"stellantis-stla-minus81-dec14"},
-        {"d":"2026-12-15","s":"expedia-expe-minus60-jefferies-dec14"},
-        {"d":"2026-12-15","s":"ddog-plus64-cybersecurity-dec14"},
-        {"d":"2026-12-15","s":"expro-bakerhughes-subsea-35bn-dec13"},
-        {"d":"2026-12-16","s":"riksbank-dec16-hold-expected"},
-        {"d":"2026-12-16","s":"fed-dec9-week-after-10y-down-eurusd-lower"},
-        {"d":"2026-12-16","s":"russia-ukraine-pow-swap-ceasefire-dec15"},
-        {"d":"2026-12-16","s":"us-india-interim-trade-deal-dec15"},
-        {"d":"2026-12-16","s":"northkorea-decisive-nuclear-steps-dec15"},
-        {"d":"2026-12-16","s":"uk-investigation-trump-putin-ukraine-memo-dec15"},
-        {"d":"2026-12-16","s":"us10y-unverified-dec16"},
-        {"d":"2026-12-16","s":"bund10y-unverified-dec16"},
-        {"d":"2026-12-16","s":"eurusd-10733-minus020pct-dec15"},
-        {"d":"2026-12-16","s":"omxh25-603043-minus119-dec15"},
-        {"d":"2026-12-16","s":"omxs30-324702-minus135-dec15"},
-        {"d":"2026-12-16","s":"omxc25-196609-plus016-dec15"},
-        {"d":"2026-12-16","s":"obx-197840-minus124-dec15"},
-        {"d":"2026-12-16","s":"atlas-copco-a-se-minus31-dec15"},
-        {"d":"2026-12-16","s":"saab-b-se-plus27-dec15"},
-        {"d":"2026-12-16","s":"volvo-cars-b-se-positive-dec15"},
-        {"d":"2026-12-17","s":"ecb-decision-dec17-radar"},
-        {"d":"2026-12-17","s":"boe-decision-dec17-radar"},
-        {"d":"2026-12-17","s":"riksbank-hiked-200-dec16-followup"},
-        {"d":"2026-12-17","s":"omxs30-321096-minus111-dec16"},
-        {"d":"2026-12-17","s":"eurusd-approx10666-dec16"},
-        {"d":"2026-12-18","s":"ecb-decision-dec17-followup-unverified"},
-        {"d":"2026-12-18","s":"boe-decision-dec17-followup-unverified"},
-        {"d":"2026-12-18","s":"rates-fx-nordic-unverified-dec17"}
+        {
+            "d": "2026-12-07",
+            "s": "us-jobs-nov-miss-minus6k-followup-dec4"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "hormuz-5tankers-fires-dec5-oil-unfazed"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "russia-ukraine-strikes-nuke-lab-nnovgorod-dec6"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "nvda-senate-continued-dec4-mixed"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "hegseth-blocks-patriot-ukraine-dec6"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "lithuania-cancels-kaliningrad-dec6"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "pakistan-rekodiq-barrick-suspends-dec6"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "iraq-opec-suspension-floated-denied"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "china-ai-hack-usgov-dec6"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "us10y-502-approx-minus6bp-dec4"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "bund10y-unverified-dec7"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "eurusd-10801-ecb-ref-dec4"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "omxs30-335921-minus010-dec4"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "obx-plus010-dec4"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "omxh25-unverified-dec7"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "omxc25-unverified-dec7"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "nordic-movers-saab-evo-atco-hm-gjensidige-dec4"
+        },
+        {
+            "d": "2026-12-07",
+            "s": "intesa-mps-393bn-dec2026"
+        },
+        {
+            "d": "2026-12-08",
+            "s": "russia-ukraine-rocketbrigade-retaliation-dec7"
+        },
+        {
+            "d": "2026-12-08",
+            "s": "germany-shadow-fleet-tanker-seized-dec7"
+        },
+        {
+            "d": "2026-12-08",
+            "s": "kerch-bridge-explosion-dec7"
+        },
+        {
+            "d": "2026-12-08",
+            "s": "us10y-unverified-dec8"
+        },
+        {
+            "d": "2026-12-08",
+            "s": "bund10y-unverified-dec8"
+        },
+        {
+            "d": "2026-12-08",
+            "s": "eurusd-10865-plus059-dec7-ecb"
+        },
+        {
+            "d": "2026-12-08",
+            "s": "nordic-indices-unverified-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "fed-decision-dec9-hike-expected-21h"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "hormuz-econ-dday-threat-rial-freefall-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "russia-ukraine-massive-retaliation-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "eu-leaders-kyiv-visit-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "us-canada-tariff-threat-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "houthis-60killed-saudi-crossborder-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "us10y-502approx-tier-b-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "bund10y-321approx-tier-b-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "eurusd-10863-approx-dec9"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "omxh25-617121-minus058-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "omxs30-plus10-tier-b-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "omxc25-unverified-dec9"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "obx-unverified-dec9"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "ucl-md6-bayern-35-slavia-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "ucl-md6-barcelona-21-mancity-dec8"
+        },
+        {
+            "d": "2026-12-09",
+            "s": "ucl-md6-other-results-dec8"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "us-cpi-nov-radar-dec10"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "fed-dec9-hike-4pct-425-dotplot-4-6-dec10"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "hormuz-irgc-forever-tankers-mines-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "rates-unverified-dec9-dec10"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "eurusd-10884-minus007-dec10"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "micron-mu-plus862-35bn-buyback-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "coinbase-coin-plus735-bitcoin-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "omxh25-618526-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "omxs30-336228-plus027-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "omxc25-200293-plus075-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "obx-alltime-high-plus057-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "frontline-fro-no-plus318-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "saab-b-se-plus185-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "advent-bain-melrose-87bn-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "roche-progentos-145bn-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "ucl-realmadrid-arsenal-42-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "ucl-liverpool-porto-12-dec9"
+        },
+        {
+            "d": "2026-12-10",
+            "s": "ucl-dortmund-inter-21-dec9"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "us-cpi-nov-37pct-dec10-followup"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "nvda-10q-compliance-risk-minus53-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "hormuz-tankers-idling-56dark-brent90-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "trump-pickaxe-mountain-iran-strike-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "broadcom-q4-beat-ai-fy27-dec9"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "sp500-minus291-hawkish-fed-cpi-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "us10y-491-minus5bp-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "bund10y-314-minus3bp-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "eurusd-unverified-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "omxh25-612626-minus095-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "omxs30-331640-minus136-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "omxc25-20034-plus002-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "obx-minus089-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "vestas-dk-plus612-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "okta-okta-minus947-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "ciena-cien-minus79-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "rollins-rol-minus643-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "caterpillar-cat-minus60-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "adobe-adbe-minus58-dec10"
+        },
+        {
+            "d": "2026-12-11",
+            "s": "nexans-viakable-44bn-dec9"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "hormuz-irgc-5tankers-mines-uscentcom-denies-dec13"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "russia-ukraine-powergrid-zelenskyy-noreadmission-dec13"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "israel-eisenkot-pm-lapid-nopaltstate-dec13"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "serbia-factory-explosion-13dead-dec12"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "canada-india-cepa-concluded-dec12"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "vietnam-us-tariffs-zero-g20-dec13"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "northkorea-japan-longrange-targets-dec13"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "us10y-488-minus3bp-dec11"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "bund10y-unverified-dec11"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "eurusd-10786-approx-dec11"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "nordic-indices-unverified-dec11"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "omxs30-broad-decline-open-dec11"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "goldfields-northernstar-38bn-revised-dec2026"
+        },
+        {
+            "d": "2026-12-14",
+            "s": "clearlake-troon-2bn-dec10"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "sp500-minus115-oracle-q2-miss-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "oracle-q2-fy27-miss-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "trump-media-tae-nuclear-6bn-vote-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "us10y-486-plus06bp-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "bund10y-310-minus2bp-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "eurusd-10735-minus007pct-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "omxh25-610298-plus071-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "omxs30-329161-plus011-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "omxc25-196295-minus111-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "obx-200320-plus101-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "nordsemi-no-plus435-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "nokia-he-plus227-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "take-two-ttwo-minus94-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "bmy-minus84-milvexian-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "stellantis-stla-minus81-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "expedia-expe-minus60-jefferies-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "ddog-plus64-cybersecurity-dec14"
+        },
+        {
+            "d": "2026-12-15",
+            "s": "expro-bakerhughes-subsea-35bn-dec13"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "riksbank-dec16-hold-expected"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "fed-dec9-week-after-10y-down-eurusd-lower"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "russia-ukraine-pow-swap-ceasefire-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "us-india-interim-trade-deal-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "northkorea-decisive-nuclear-steps-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "uk-investigation-trump-putin-ukraine-memo-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "us10y-unverified-dec16"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "bund10y-unverified-dec16"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "eurusd-10733-minus020pct-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "omxh25-603043-minus119-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "omxs30-324702-minus135-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "omxc25-196609-plus016-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "obx-197840-minus124-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "atlas-copco-a-se-minus31-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "saab-b-se-plus27-dec15"
+        },
+        {
+            "d": "2026-12-16",
+            "s": "volvo-cars-b-se-positive-dec15"
+        },
+        {
+            "d": "2026-12-17",
+            "s": "ecb-decision-dec17-radar"
+        },
+        {
+            "d": "2026-12-17",
+            "s": "boe-decision-dec17-radar"
+        },
+        {
+            "d": "2026-12-17",
+            "s": "riksbank-hiked-200-dec16-followup"
+        },
+        {
+            "d": "2026-12-17",
+            "s": "omxs30-321096-minus111-dec16"
+        },
+        {
+            "d": "2026-12-17",
+            "s": "eurusd-approx10666-dec16"
+        },
+        {
+            "d": "2026-12-18",
+            "s": "ecb-decision-dec17-followup-unverified"
+        },
+        {
+            "d": "2026-12-18",
+            "s": "boe-decision-dec17-followup-unverified"
+        },
+        {
+            "d": "2026-12-18",
+            "s": "rates-fx-nordic-unverified-dec17"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "boj-hike-15-dec18"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "norgesbank-hold-450-dec18"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "boe-hold-4-5-4-dec17-reaction"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "eurusd-10682-minus039-dec18"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "us10y-498-unverified-dec18"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "carnival-ccl-plus7-dec18"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "micron-mu-minus-intraday-dec18"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "omxs30-328243-plus114-dec18"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "swedbank-eib-dec18"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "dynavox-minus63-dec18"
+        },
+        {
+            "d": "2026-12-21",
+            "s": "fagerhult-ceo-leaves-dec18"
+        }
     ],
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-21"
 }
