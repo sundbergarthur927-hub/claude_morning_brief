@@ -1,78 +1,6 @@
 {
     "stories": [
         {
-            "d": "2026-12-07",
-            "s": "us-jobs-nov-miss-minus6k-followup-dec4"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "hormuz-5tankers-fires-dec5-oil-unfazed"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "russia-ukraine-strikes-nuke-lab-nnovgorod-dec6"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "nvda-senate-continued-dec4-mixed"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "hegseth-blocks-patriot-ukraine-dec6"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "lithuania-cancels-kaliningrad-dec6"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "pakistan-rekodiq-barrick-suspends-dec6"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "iraq-opec-suspension-floated-denied"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "china-ai-hack-usgov-dec6"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "us10y-502-approx-minus6bp-dec4"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "bund10y-unverified-dec7"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "eurusd-10801-ecb-ref-dec4"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "omxs30-335921-minus010-dec4"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "obx-plus010-dec4"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "omxh25-unverified-dec7"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "omxc25-unverified-dec7"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "nordic-movers-saab-evo-atco-hm-gjensidige-dec4"
-        },
-        {
-            "d": "2026-12-07",
-            "s": "intesa-mps-393bn-dec2026"
-        },
-        {
             "d": "2026-12-08",
             "s": "russia-ukraine-rocketbrigade-retaliation-dec7"
         },
@@ -583,7 +511,19 @@
         {
             "d": "2026-12-21",
             "s": "fagerhult-ceo-leaves-dec18"
+        },
+        {
+            "d": "2026-12-22",
+            "s": "omxs30-330351-plus064-dec21"
+        },
+        {
+            "d": "2026-12-22",
+            "s": "eurusd-unverified-dec21"
+        },
+        {
+            "d": "2026-12-22",
+            "s": "rates-unverified-dec21"
         }
     ],
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-22"
 }
