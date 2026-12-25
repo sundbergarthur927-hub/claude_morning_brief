@@ -1,78 +1,6 @@
 {
     "stories": [
         {
-            "d": "2026-12-10",
-            "s": "us-cpi-nov-radar-dec10"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "fed-dec9-hike-4pct-425-dotplot-4-6-dec10"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "hormuz-irgc-forever-tankers-mines-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "rates-unverified-dec9-dec10"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "eurusd-10884-minus007-dec10"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "micron-mu-plus862-35bn-buyback-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "coinbase-coin-plus735-bitcoin-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "omxh25-618526-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "omxs30-336228-plus027-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "omxc25-200293-plus075-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "obx-alltime-high-plus057-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "frontline-fro-no-plus318-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "saab-b-se-plus185-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "advent-bain-melrose-87bn-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "roche-progentos-145bn-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "ucl-realmadrid-arsenal-42-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "ucl-liverpool-porto-12-dec9"
-        },
-        {
-            "d": "2026-12-10",
-            "s": "ucl-dortmund-inter-21-dec9"
-        },
-        {
             "d": "2026-12-11",
             "s": "us-cpi-nov-37pct-dec10-followup"
         },
@@ -471,7 +399,19 @@
         {
             "d": "2026-12-24",
             "s": "nordic-indices-unverified-dec23"
+        },
+        {
+            "d": "2026-12-25",
+            "s": "us10y-bund10y-unverified-dec24"
+        },
+        {
+            "d": "2026-12-25",
+            "s": "eurusd-unverified-dec24"
+        },
+        {
+            "d": "2026-12-25",
+            "s": "nordic-indices-closed-dec24"
         }
     ],
-    "last_updated": "2026-12-24"
+    "last_updated": "2026-12-25"
 }
