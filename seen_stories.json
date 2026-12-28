@@ -1,86 +1,6 @@
 {
     "stories": [
         {
-            "d": "2026-12-11",
-            "s": "us-cpi-nov-37pct-dec10-followup"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "nvda-10q-compliance-risk-minus53-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "hormuz-tankers-idling-56dark-brent90-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "trump-pickaxe-mountain-iran-strike-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "broadcom-q4-beat-ai-fy27-dec9"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "sp500-minus291-hawkish-fed-cpi-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "us10y-491-minus5bp-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "bund10y-314-minus3bp-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "eurusd-unverified-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "omxh25-612626-minus095-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "omxs30-331640-minus136-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "omxc25-20034-plus002-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "obx-minus089-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "vestas-dk-plus612-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "okta-okta-minus947-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "ciena-cien-minus79-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "rollins-rol-minus643-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "caterpillar-cat-minus60-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "adobe-adbe-minus58-dec10"
-        },
-        {
-            "d": "2026-12-11",
-            "s": "nexans-viakable-44bn-dec9"
-        },
-        {
             "d": "2026-12-14",
             "s": "hormuz-irgc-5tankers-mines-uscentcom-denies-dec13"
         },
@@ -411,7 +331,19 @@
         {
             "d": "2026-12-25",
             "s": "nordic-indices-closed-dec24"
+        },
+        {
+            "d": "2026-12-28",
+            "s": "us10y-bund10y-unverified-dec24"
+        },
+        {
+            "d": "2026-12-28",
+            "s": "eurusd-unverified-dec24-brief"
+        },
+        {
+            "d": "2026-12-28",
+            "s": "nordic-indices-unverified-dec24"
         }
     ],
-    "last_updated": "2026-12-25"
+    "last_updated": "2026-12-28"
 }
