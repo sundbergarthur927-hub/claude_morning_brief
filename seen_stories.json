@@ -1,62 +1,6 @@
 {
     "stories": [
         {
-            "d": "2026-12-14",
-            "s": "hormuz-irgc-5tankers-mines-uscentcom-denies-dec13"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "russia-ukraine-powergrid-zelenskyy-noreadmission-dec13"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "israel-eisenkot-pm-lapid-nopaltstate-dec13"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "serbia-factory-explosion-13dead-dec12"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "canada-india-cepa-concluded-dec12"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "vietnam-us-tariffs-zero-g20-dec13"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "northkorea-japan-longrange-targets-dec13"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "us10y-488-minus3bp-dec11"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "bund10y-unverified-dec11"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "eurusd-10786-approx-dec11"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "nordic-indices-unverified-dec11"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "omxs30-broad-decline-open-dec11"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "goldfields-northernstar-38bn-revised-dec2026"
-        },
-        {
-            "d": "2026-12-14",
-            "s": "clearlake-troon-2bn-dec10"
-        },
-        {
             "d": "2026-12-15",
             "s": "sp500-minus115-oracle-q2-miss-dec14"
         },
@@ -343,7 +287,19 @@
         {
             "d": "2026-12-28",
             "s": "nordic-indices-unverified-dec24"
+        },
+        {
+            "d": "2026-12-29",
+            "s": "us10y-bund10y-unverified-dec28"
+        },
+        {
+            "d": "2026-12-29",
+            "s": "eurusd-10665-minus003-quoted-dec29"
+        },
+        {
+            "d": "2026-12-29",
+            "s": "nordic-indices-unverified-dec28"
         }
     ],
-    "last_updated": "2026-12-28"
+    "last_updated": "2026-12-29"
 }
