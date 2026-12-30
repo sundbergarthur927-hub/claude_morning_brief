@@ -1,78 +1,6 @@
 {
     "stories": [
         {
-            "d": "2026-12-15",
-            "s": "sp500-minus115-oracle-q2-miss-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "oracle-q2-fy27-miss-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "trump-media-tae-nuclear-6bn-vote-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "us10y-486-plus06bp-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "bund10y-310-minus2bp-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "eurusd-10735-minus007pct-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "omxh25-610298-plus071-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "omxs30-329161-plus011-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "omxc25-196295-minus111-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "obx-200320-plus101-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "nordsemi-no-plus435-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "nokia-he-plus227-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "take-two-ttwo-minus94-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "bmy-minus84-milvexian-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "stellantis-stla-minus81-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "expedia-expe-minus60-jefferies-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "ddog-plus64-cybersecurity-dec14"
-        },
-        {
-            "d": "2026-12-15",
-            "s": "expro-bakerhughes-subsea-35bn-dec13"
-        },
-        {
             "d": "2026-12-16",
             "s": "riksbank-dec16-hold-expected"
         },
@@ -299,7 +227,19 @@
         {
             "d": "2026-12-29",
             "s": "nordic-indices-unverified-dec28"
+        },
+        {
+            "d": "2026-12-30",
+            "s": "us10y-bund10y-unverified-dec29"
+        },
+        {
+            "d": "2026-12-30",
+            "s": "eurusd-unverified-dec29"
+        },
+        {
+            "d": "2026-12-30",
+            "s": "nordic-indices-unverified-dec29"
         }
     ],
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-30"
 }
