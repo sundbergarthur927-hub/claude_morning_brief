@@ -1,70 +1,6 @@
 {
     "stories": [
         {
-            "d": "2026-12-16",
-            "s": "riksbank-dec16-hold-expected"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "fed-dec9-week-after-10y-down-eurusd-lower"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "russia-ukraine-pow-swap-ceasefire-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "us-india-interim-trade-deal-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "northkorea-decisive-nuclear-steps-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "uk-investigation-trump-putin-ukraine-memo-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "us10y-unverified-dec16"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "bund10y-unverified-dec16"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "eurusd-10733-minus020pct-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "omxh25-603043-minus119-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "omxs30-324702-minus135-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "omxc25-196609-plus016-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "obx-197840-minus124-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "atlas-copco-a-se-minus31-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "saab-b-se-plus27-dec15"
-        },
-        {
-            "d": "2026-12-16",
-            "s": "volvo-cars-b-se-positive-dec15"
-        },
-        {
             "d": "2026-12-17",
             "s": "ecb-decision-dec17-radar"
         },
@@ -239,7 +175,27 @@
         {
             "d": "2026-12-30",
             "s": "nordic-indices-unverified-dec29"
+        },
+        {
+            "d": "2026-12-31",
+            "s": "us10y-509-plus16bp-dec30"
+        },
+        {
+            "d": "2026-12-31",
+            "s": "bund10y-unconfirmed-dec30"
+        },
+        {
+            "d": "2026-12-31",
+            "s": "eurusd-unverified-dec30"
+        },
+        {
+            "d": "2026-12-31",
+            "s": "omxs30-unchanged-dec30"
+        },
+        {
+            "d": "2026-12-31",
+            "s": "enea-fell-dec30"
         }
     ],
-    "last_updated": "2026-12-30"
+    "last_updated": "2026-12-31"
 }
