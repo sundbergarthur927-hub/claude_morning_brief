@@ -1,26 +1,6 @@
 {
     "stories": [
         {
-            "d": "2026-12-17",
-            "s": "ecb-decision-dec17-radar"
-        },
-        {
-            "d": "2026-12-17",
-            "s": "boe-decision-dec17-radar"
-        },
-        {
-            "d": "2026-12-17",
-            "s": "riksbank-hiked-200-dec16-followup"
-        },
-        {
-            "d": "2026-12-17",
-            "s": "omxs30-321096-minus111-dec16"
-        },
-        {
-            "d": "2026-12-17",
-            "s": "eurusd-approx10666-dec16"
-        },
-        {
             "d": "2026-12-18",
             "s": "ecb-decision-dec17-followup-unverified"
         },
@@ -195,7 +175,31 @@
         {
             "d": "2026-12-31",
             "s": "enea-fell-dec30"
+        },
+        {
+            "d": "2027-01-01",
+            "s": "us10y-521-plus12bp-dec31"
+        },
+        {
+            "d": "2027-01-01",
+            "s": "bund10y-329-dec31"
+        },
+        {
+            "d": "2027-01-01",
+            "s": "eurusd-unverified-dec31"
+        },
+        {
+            "d": "2027-01-01",
+            "s": "omxh25-629797-plus008-dec30"
+        },
+        {
+            "d": "2027-01-01",
+            "s": "omxs30-338071-plus001-dec30"
+        },
+        {
+            "d": "2027-01-01",
+            "s": "omxc25-obx-unverified-dec30"
         }
     ],
-    "last_updated": "2026-12-31"
+    "last_updated": "2027-01-01"
 }
